@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/landing.css">
+</head>
+<body>
+  <div class="mobile-menu">
+    <div class="mobile-menu-inner">
+      <header class="mobile-menu-header">
+        <label for="mobile-menu-handler"><img src="assets/img/close-icon.svg"></label>
+      </header>
+      <main class="mobile-menu-content">
+        <ul class="menu">
+          <li class="active"><a href="#">Home</a></li>
+          <li><a href="#">Our Products</a></li>
+          <li>
+            <a href="#">Resources</a>
+            <ul>
+              <li><a href="#">Partners</a></li>
+              <li><a href="#">Community</a></li>
+              <li><a href="#">Developers</a></li>
+              <li><a href="#">App</a></li>
+              <li><a href="#">Blog</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Contacts</a></li>
+        </ul>
+
+        <div class="btn-group flex-column gap-8">
+          <a href="#" class="btn btn-primary">Login</a>
+          <a href="#" class="btn btn-ghost">Sign Up</a>
+        </div>
+      </main>
+      <footer class="mobile-menu-footer">&copy; 2023 Lookscout. All Rights Reserved.</footer>
+    </div>
+  </div>
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="logo"><img src="assets/img/logo.svg" alt="Landing Page Logo"></a>
+
+      <label class="mobile-menu-handler"><img src="assets/img/mobile-menu-icon.svg"><input id="mobile-menu-handler" type="checkbox"></label>
+
+      <ul class="menu desktop-flex">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Our Products</a></li>
+        <li>
+          <a href="#">Resources</a>
+          <ul>
+            <li><a href="#">Partners</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">Developers</a></li>
+            <li><a href="#">App</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Contacts</a></li>
+      </ul>
+
+      <div class="btn-group gap-8 desktop-block">
+        <a href="#" class="btn btn-ghost">Sign Up</a>
+        <a href="#" class="btn btn-primary">Login</a>
+      </div>
+    </nav>
+  </header>
+  <div class="hero">
+    <div class="hero-inner container">
+      <h1>Your Supercharged <br class="desktop-hidden"> Design <br class="desktop-block">Workflow.</h1>
+      <p>We’ve been told it is possible to revolutionize the payment industry. We have not reinvented the wheel, we decided to build upon it - successfully.</p>
+      <div class="btn-group">
+        <a href="#" class="btn btn-primary">Get Started</a>
+        <a href="#" class="btn">Contact Us</a>
+      </div>
+    </div>
+    <img class="hero-bottom" src="assets/img/hero-scene.webp">
+  </div>
+</body>
+</html>
